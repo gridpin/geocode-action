@@ -1,6 +1,6 @@
 # GridPin Geocode
 
-**Countries:** Australia, Belgium, Brazil, Canada, Czechia, France, Germany, Italy, Mexico, Netherlands, New Zealand, Poland, Portugal, Serbia, Spain, United States. For addresses in other countries there are no answers.
+**Countries:** Australia, Austria, Belgium, Brazil, Canada, Czechia, Denmark, Finland, France, Germany, Italy, Mexico, Netherlands, New Zealand, Norway, Poland, Portugal, Serbia, Spain, Switzerland, United States. For addresses in other countries there are no answers.
 
 A step for GitHub Actions that adds points to the addresses of a CSV file in your repository. The addresses are read
 on the runner by the GridPin program: no API key, no account, and no address is sent anywhere.

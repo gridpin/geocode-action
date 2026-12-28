@@ -1,10 +1,10 @@
 {
   "_about": "The GridPin command-line archives of the release this action runs, with their SHA-256 from the release's SHA256SUMS. Kept equal to gridpin/sheets.json's release by the repository checks (tools/test_github_action.py).",
-  "release": "v0.13.0",
+  "release": "v0.14.0",
   "base_url": "https://github.com/gridpin/gridpin/releases/download",
   "archives": {
-    "Linux-X64": {"file": "gridpin-x86_64-unknown-linux-musl.tar.gz", "sha256": "6d5e892c53d7663341db1a86ff96816d378fee0b9caff76f12edf527bd2bfd0c"},
-    "Linux-ARM64": {"file": "gridpin-aarch64-unknown-linux-musl.tar.gz", "sha256": "495ac04b420c33750206c589f7bea79c7cc1251a79574f0b761fc8ea50ae971a"},
-    "macOS-ARM64": {"file": "gridpin-aarch64-apple-darwin.tar.gz", "sha256": "e0db8a1b9791d8cb7ccd34c38cb944f47ee81aab6c3f0261a867d78914cb9369"}
+    "Linux-X64": {"file": "gridpin-x86_64-unknown-linux-musl.tar.gz", "sha256": "cc9ceca2eeaee149de149ef9329220e31c3ea6e99979134558393226550d1a52"},
+    "Linux-ARM64": {"file": "gridpin-aarch64-unknown-linux-musl.tar.gz", "sha256": "c107eeedcefa364446ca8cded4411d4c372809daf0e2383f4456f1ff49675fa2"},
+    "macOS-ARM64": {"file": "gridpin-aarch64-apple-darwin.tar.gz", "sha256": "d7639f3b78caae83378eac4a510ee875434f105e215d00f7941006c11f234e4c"}
   }
 }
